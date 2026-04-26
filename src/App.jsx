@@ -799,7 +799,7 @@ export default function App() {
         <div className="w-full max-w-md bg-[#0a0f1c]/80 backdrop-blur-xl border border-slate-800 rounded-3xl p-8 shadow-2xl relative z-10">
           <div className="flex flex-col items-center mb-8">
             <BrandLogo />
-            <p className="text-slate-400 text-sm mt-4 text-center">Gunakan kredensial <br/><b>admin/admin123</b> atau <b>member/member123</b></p>
+            <p className="text-slate-400 text-sm mt-4 text-center"> Masukkan Username Dan Password anda </p>
           </div>
 
           <form onSubmit={handleLoginSubmit} className="space-y-5">
