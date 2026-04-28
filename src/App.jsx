@@ -174,9 +174,9 @@ export default function App() {
     else localStorage.removeItem('aura_rem_user');
 
     try {
-      if (u === 'admin' && p === 'admin123') {
+      if (u === 'admin' && p === 'bismillah') {
         setCurrentUser({ name: 'Super Admin', username: 'admin', role: 'admin', batch: 'Elite Master', avatar: null });
-      } else if (u === 'member' && p === 'member123') {
+      } else if (u === 'member' && p === 'AuraCode07') {
         setCurrentUser({ name: 'Pro Member', username: 'member', role: 'member', batch: 'Batch 1', avatar: null });
       } else {
         const snapshot = await getDocs(collection(db, 'artifacts', appId, 'public', 'data', 'custom_members'));
